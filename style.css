@@ -20,4 +20,11 @@ h3 { margin:0 0 4px; font-size:1.1rem; }
 a { color:var(--accent); }
 .contact { padding-left:18px; }
 footer { text-align:center; color:var(--muted); padding:30px; font-size:.9rem; }
-@media (max-width:540px) { .nav nav a { margin:0 12px 0 0; } .hero h1 { font-size:1.9rem; } }
+@media (max-width:540px) {
+  .nav nav a { margin:0 12px 0 0; }
+  .hero h1 { font-size:1.9rem; }
+  section { scroll-margin-top:8rem; }
+}
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+}
